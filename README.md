@@ -1,6 +1,10 @@
-# Bniya 的 Skills 集成仓库
+# Bniya Skills｜Agent 工作流与来源目录
 
-我的 Codex 技能工作台。新需求从 **需求翻译与验收** 开始：先问想要什么效果，等回答后分派给前端或视频流程，最后拿实际页面、分镜、工程或成片对照原预期。
+本仓由 **Bniya-cn 整理、适配与维护**。收录的技能来自多个上游，包括 [Emil Kowalski](https://github.com/emilkowalski/skills)、[vibe-motion](https://github.com/vibe-motion/skills) 和 [Remotion](https://github.com/remotion-dev/skills) 等；原技能、代码和素材归各自作者或权利人，沿用各自许可。
+
+本仓编写的部分包括「需求翻译与验收」以及前端、产品视频的分工流程。每项的来源和适配关系见[中文技能目录](CATALOG.md)；尚未核实作者的明确标注，不列为 Bniya 原创。
+
+新需求从 **需求翻译与验收** 开始：先问想要什么效果，等回答后分派给前端或视频流程，最后拿实际页面、分镜、工程或成片对照原预期。
 
 [中文技能目录（242 项）](CATALOG.md) · [机器可读清单](catalog.json) · [来源与打包范围](SOURCES.md)
 
