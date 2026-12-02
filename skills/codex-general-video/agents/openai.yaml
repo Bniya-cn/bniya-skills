@@ -1,0 +1,4 @@
+interface:
+  display_name: "多镜头视频组装"
+  short_description: "组织多镜头视频的制作、素材分包和组装；片型与素材仍需指定。"
+  default_prompt: "使用 $codex-general-video 完成这项多镜头视频组装任务。"

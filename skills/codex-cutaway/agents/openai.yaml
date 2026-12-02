@@ -1,0 +1,4 @@
+interface:
+  display_name: "机械拆解镜头"
+  short_description: "从单张机械物体参考用 Three.js 重建并拍摄部件拆解、爆炸与回装动画；推断出的内构不是工程图。"
+  default_prompt: "使用 $codex-cutaway 完成这项机械拆解镜头任务。"

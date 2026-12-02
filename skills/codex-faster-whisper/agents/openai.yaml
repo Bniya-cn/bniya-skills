@@ -1,0 +1,4 @@
+interface:
+  display_name: "离线语音转写"
+  short_description: "用本机已有语音模型离线转写，按片段输出文字和时间戳"
+  default_prompt: "请使用 $codex-faster-whisper，完成这次的离线语音转写。"

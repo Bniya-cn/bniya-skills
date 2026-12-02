@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑工程图片生成"
+  short_description: "用可用图像模型生成或编辑产品、角色、场景等参考图，模型与额度另验。"
+  default_prompt: "使用 $codex-chatcut-image-gen 完成这项剪辑工程图片生成任务。"

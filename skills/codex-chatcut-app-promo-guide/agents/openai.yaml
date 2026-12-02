@@ -1,0 +1,4 @@
+interface:
+  display_name: "应用发布片策划"
+  short_description: "组织 App 卖点、脚本和动效或生成式镜头，制作产品宣传片方案。"
+  default_prompt: "使用 $codex-chatcut-app-promo-guide 完成这项应用发布片策划任务。"

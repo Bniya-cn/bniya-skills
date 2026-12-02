@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频组件库接入"
+  short_description: "加入现成的标题、字幕、图表等视频组件；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-remotion-elements，完成这次的视频组件库接入。"

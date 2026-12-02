@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播去冗与节奏重剪"
+  short_description: "针对「口播去冗与节奏重剪」：围绕已有口播素材编排剪辑、信息卡、画面和字幕。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-talking-head-recut 完成这项口播去冗与节奏重剪任务。"

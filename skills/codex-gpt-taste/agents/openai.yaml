@@ -1,0 +1,4 @@
+interface:
+  display_name: "视觉方向对照评议"
+  short_description: "用于视觉方向对照评议：根据目标素材与当前工具合同执行对应步骤，并检查实际交付。"
+  default_prompt: "使用 $codex-gpt-taste 完成这项视觉方向对照评议任务。"

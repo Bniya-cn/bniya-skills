@@ -1,0 +1,4 @@
+interface:
+  display_name: "原声人声分离"
+  short_description: "对既有声音使用人声增强或隔离，减少噪声；不等于重录。"
+  default_prompt: "使用 $codex-chatcut-voice-isolation 完成这项原声人声分离任务。"

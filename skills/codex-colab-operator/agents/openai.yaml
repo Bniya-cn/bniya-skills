@@ -1,0 +1,4 @@
+interface:
+  display_name: "远程渲染算力"
+  short_description: "用 CLI 管理 Colab 会话、同步文件和运行脚本"
+  default_prompt: "请使用 $codex-colab-operator，完成这次的远程渲染算力。"

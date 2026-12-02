@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端｜动效设计与性能"
+  short_description: "围绕一个界面变化选择实现、编排、性能排查或只读审查，并检查结束状态。"
+  default_prompt: "使用 $codex-fe-motion 处理这段界面过渡，检查节奏、中断、减少动态效果和完成状态。"

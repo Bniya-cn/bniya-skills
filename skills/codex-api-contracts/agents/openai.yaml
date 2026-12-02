@@ -1,0 +1,6 @@
+interface:
+  display_name: "接口与数据契约"
+  short_description: "Align frontend requests, response handling and persistence wi..."
+  default_prompt: "Use $codex-api-contracts for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

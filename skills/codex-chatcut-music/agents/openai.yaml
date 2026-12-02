@@ -1,0 +1,4 @@
+interface:
+  display_name: "片中音乐制作"
+  short_description: "生成背景器乐或带人声歌曲；产物需另验时长、听感与使用条件。"
+  default_prompt: "使用 $codex-chatcut-music 完成这项片中音乐制作任务。"

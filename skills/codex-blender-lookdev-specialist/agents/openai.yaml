@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维材质专项"
+  short_description: "Internal Blender look-development specialist, loaded only by codex-blender-art"
+  default_prompt: "使用 $codex-blender-lookdev-specialist 处理这项任务，并核对实际结果。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 浏览器与电脑操作"
+  short_description: "使用当前 Codex CUA 控制指定浏览器或原生应用，保留会话、真实工具合同、观察证据和任务授权边界。"
+  default_prompt: "使用 $codex-computer-use 在我指定的浏览器或应用中完成任务并核实结果。"

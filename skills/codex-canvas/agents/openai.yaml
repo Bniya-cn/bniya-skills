@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互画布组件"
+  short_description: "本地附带 Canvas SDK 类型及表单、图表、流程图等组件；现有证据不足以认定它是通用网页或视频渲染器。"
+  default_prompt: "使用 $codex-canvas 完成这项交互画布组件任务。"

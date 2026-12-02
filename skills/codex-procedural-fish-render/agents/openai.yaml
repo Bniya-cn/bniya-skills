@@ -1,0 +1,4 @@
+interface:
+  display_name: "程序鱼群运动镜头"
+  short_description: "用现有程序鱼项目渲染运动视频；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-procedural-fish-render，完成这次的程序鱼群运动镜头。"

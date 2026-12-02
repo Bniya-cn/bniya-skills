@@ -1,0 +1,6 @@
+interface:
+  display_name: "Excel 活动工作簿"
+  short_description: "Control an open or active Microsoft Excel workbook through the ChatGPT add-in "
+  default_prompt: "使用 $codex-excel-live 处理这项任务，并核对实际结果。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端｜页面设计与布局"
+  short_description: "从参考到页面布局，处理中文长文、响应式、组件状态与设计还原。"
+  default_prompt: "使用 $codex-fe-ui 把这个页面按参考实现，重点检查移动端布局、中文断行和关键状态。"

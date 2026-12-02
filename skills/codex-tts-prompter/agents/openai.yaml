@@ -1,0 +1,4 @@
+interface:
+  display_name: "旁白提示词"
+  short_description: "针对「旁白提示词」：编写语音合成提示词；实际发音与音色需试听。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-tts-prompter 完成这项旁白提示词任务。"

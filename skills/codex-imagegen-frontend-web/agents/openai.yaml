@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页界面概念图"
+  short_description: "网页视觉图生成入口，适合探索页面外观；实际组件和逻辑仍需开发。"
+  default_prompt: "使用 $codex-imagegen-frontend-web 完成这项网页界面概念图任务。"

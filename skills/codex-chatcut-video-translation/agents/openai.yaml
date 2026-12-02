@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频字幕与配音本地化"
+  short_description: "为已有视频组织翻译、本地化与必要的字幕或配音环节。"
+  default_prompt: "使用 $codex-chatcut-video-translation 完成这项视频字幕与配音本地化任务。"

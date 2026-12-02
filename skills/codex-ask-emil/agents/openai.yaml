@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互动效技能选择"
+  short_description: "在前端动效子技能中选择一个合适入口，区分实现、评审、术语与性能问题"
+  default_prompt: "请使用 $codex-ask-emil，完成这次的交互动效技能选择。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品视频｜验收与交付"
+  short_description: "检查实际成片、声音和字幕，按需核对横竖版、可重渲工程与剪辑草稿。"
+  default_prompt: "用 $codex-film-deliver 检查这份成片，并按指定规格整理可交接文件。"

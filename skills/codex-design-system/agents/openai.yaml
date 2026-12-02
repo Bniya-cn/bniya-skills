@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目设计变量与组件规范"
+  short_description: "规划可复用的设计变量、组件及状态规范；仍要在项目中实现并维护。"
+  default_prompt: "使用 $codex-design-system 完成这项项目设计变量与组件规范任务。"

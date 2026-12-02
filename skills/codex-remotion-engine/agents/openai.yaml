@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐帧视频工程"
+  short_description: "定位本机示例、脚手架与 CLI，建立可重复的时间线"
+  default_prompt: "请使用 $codex-remotion-engine，完成这次的逐帧视频工程。"

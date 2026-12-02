@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维资产交给网页"
+  short_description: "将 Blender 资产作为 glTF/GLB 交给 Three.js，并用校验脚本检查 GLB。"
+  default_prompt: "使用 $codex-blender-gltf-threejs-pipeline 完成这项三维资产交给网页任务。"

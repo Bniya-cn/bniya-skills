@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex-cli-config"
+  short_description: "查看或按用户要求修改真正的 Codex CLI 配置，核对本机版本和 TOML 路径，保留无关设置及权限边界。"
+  default_prompt: "使用 $codex-cli-config 按当前任务范围完成工作，并提供实际证据。"

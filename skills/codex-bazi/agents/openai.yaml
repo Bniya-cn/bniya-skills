@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 八字文化排盘"
+  short_description: "使用原排盘脚本和五类参考进行文化解读，明确时间与输入不确定性"
+  default_prompt: "使用 $codex-bazi 解释我的八字排盘需求；只收集必要输入并保留未知时间边界。"

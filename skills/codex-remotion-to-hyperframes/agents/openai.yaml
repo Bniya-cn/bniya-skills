@@ -1,0 +1,4 @@
+interface:
+  display_name: "逐帧工程迁移到 HTML"
+  short_description: "参照 API、字体、媒体和参数映射迁移 Remotion 合成到 HyperFrames；复杂效果需复核。"
+  default_prompt: "使用 $codex-remotion-to-hyperframes 完成这项逐帧工程迁移到 HTML任务。"

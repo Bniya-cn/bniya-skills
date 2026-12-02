@@ -1,0 +1,4 @@
+interface:
+  display_name: "React 视频字幕编排"
+  short_description: "转写、展示、动画化字幕；转写和字幕样式是两个步骤。"
+  default_prompt: "使用 $codex-remotion-captions 完成这项React 视频字幕编排任务。"

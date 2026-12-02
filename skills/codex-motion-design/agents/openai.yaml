@@ -1,0 +1,4 @@
+interface:
+  display_name: "镜头动作意图"
+  short_description: "从设计意图、动作个性和编排选择动效，可用于界面或动态图形；不等于已交付某种动画文件。"
+  default_prompt: "使用 $codex-motion-design 完成这项镜头动作意图任务。"

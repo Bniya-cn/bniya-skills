@@ -1,0 +1,6 @@
+interface:
+  display_name: "变更门禁"
+  short_description: "Choose proportional acceptance and release gates for cross-mo..."
+  default_prompt: "Use $codex-change-gates for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

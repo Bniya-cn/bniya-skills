@@ -1,0 +1,4 @@
+interface:
+  display_name: "声音效果制作"
+  short_description: "按音频处理规范制作可用的音频处理效果；与新作曲是不同任务。"
+  default_prompt: "使用 $codex-chatcut-audio-processing-gen 完成这项声音效果制作任务。"

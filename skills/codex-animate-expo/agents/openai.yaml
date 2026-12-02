@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动原生动效"
+  short_description: "用 Reanimated 等实现原生手势、转场、反馈"
+  default_prompt: "请使用 $codex-animate-expo，完成这次的移动原生动效。"

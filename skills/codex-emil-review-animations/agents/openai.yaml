@@ -1,0 +1,4 @@
+interface:
+  display_name: "单个动效质量评审"
+  short_description: "逐项指出节奏、起点、反馈和中断问题，用于评审，不代替改代码"
+  default_prompt: "请使用 $codex-emil-review-animations，完成这次的单个动效质量评审。"

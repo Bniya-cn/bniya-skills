@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作选项与素材确认"
+  short_description: "生成用于收集素材、选择方案、确认制作选项的交互卡片。"
+  default_prompt: "使用 $codex-chatcut-widget-forms 完成这项制作选项与素材确认任务。"

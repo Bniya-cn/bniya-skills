@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频参数与编辑面板"
+  short_description: "把合成中的效果或参数做成可在 Remotion Studio 调整的项。"
+  default_prompt: "使用 $codex-remotion-interactivity 完成这项视频参数与编辑面板任务。"

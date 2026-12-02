@@ -1,0 +1,4 @@
+interface:
+  display_name: "GSAP 时间线编排"
+  short_description: "用 GSAP 创建 tween 与 timeline 等网页动画基础编排。"
+  default_prompt: "使用 $codex-gsap-core 完成这项GSAP 时间线编排任务。"

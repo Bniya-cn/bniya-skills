@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品视频｜策划与分镜"
+  short_description: "把真实功能和品牌素材变成可制作的镜头表，明确时长、画面和声音。"
+  default_prompt: "用 $codex-film-plan 把这些产品材料整理成一份可制作的分镜。"

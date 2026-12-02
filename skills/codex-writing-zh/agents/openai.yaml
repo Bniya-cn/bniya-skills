@@ -1,0 +1,6 @@
+interface:
+  display_name: "中文表达与编辑"
+  short_description: "面向中文读者解释、改稿或制作交接；保持事实、编号、术语和已批准原文。"
+  default_prompt: "Use $codex-writing-zh for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

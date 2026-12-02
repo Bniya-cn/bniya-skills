@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端开发｜总流程"
+  short_description: "为新页面、现有页面改版与局部修复选择必要工序，验证真实使用结果。"
+  default_prompt: "使用 $codex-fe-flow 处理这个前端需求，按实际范围选工序，并验证用户从入口到结果的流程。"

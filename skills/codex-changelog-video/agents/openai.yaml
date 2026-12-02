@@ -1,0 +1,4 @@
+interface:
+  display_name: "版本更新演示片"
+  short_description: "将版本更新和功能点转成带画面、脚本与字幕的版本发布片。"
+  default_prompt: "使用 $codex-changelog-video 完成这项版本更新演示片任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "展示页视觉方向"
+  short_description: "为展示页、作品集、发布页选择视觉方向、叙事与排版，并据此调整已有页面。"
+  default_prompt: "使用 $codex-design-taste-frontend-v1 完成这项展示页视觉方向任务。"

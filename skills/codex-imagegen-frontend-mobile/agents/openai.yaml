@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动端界面概念图"
+  short_description: "移动界面视觉图生成入口，适合探索画面；生成图不等于可交互页面。"
+  default_prompt: "使用 $codex-imagegen-frontend-mobile 完成这项移动端界面概念图任务。"

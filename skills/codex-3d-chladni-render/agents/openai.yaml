@@ -1,0 +1,4 @@
+interface:
+  display_name: "音频驱动克拉尼粒子"
+  short_description: "把音频/振型映射成克拉尼粒子动画，可出 MP4 或透明 ProRes"
+  default_prompt: "请使用 $codex-3d-chladni-render，完成这次的音频驱动克拉尼粒子。"

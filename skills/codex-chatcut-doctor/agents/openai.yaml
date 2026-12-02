@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑工程故障诊断"
+  short_description: "定位 ChatCut 项目、工具或运行环境故障；不创作媒体。"
+  default_prompt: "使用 $codex-chatcut-doctor 完成这项剪辑工程故障诊断任务。"

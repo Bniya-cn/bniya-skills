@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 状态栏"
+  short_description: "Build and enable a custom MCP statusline for the Codex CLI. U..."
+  default_prompt: "Use $codex-statusline for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: false

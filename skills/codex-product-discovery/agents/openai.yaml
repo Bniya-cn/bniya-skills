@@ -1,0 +1,6 @@
+interface:
+  display_name: "产品需求与用户研究"
+  short_description: "Use interviews, product evidence and prioritization to turn a..."
+  default_prompt: "Use $codex-product-discovery for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

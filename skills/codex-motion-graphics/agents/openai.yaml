@@ -1,0 +1,4 @@
+interface:
+  display_name: "动态图形与信息包装"
+  short_description: "制作动态文字、数据图、Logo、地图、新闻条、角标等可复用包装镜头。"
+  default_prompt: "使用 $codex-motion-graphics 完成这项动态图形与信息包装任务。"

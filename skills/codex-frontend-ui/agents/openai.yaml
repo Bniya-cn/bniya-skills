@@ -1,0 +1,6 @@
+interface:
+  display_name: "前端界面与交互"
+  short_description: "Build or adjust frontend interfaces in the product’s existing..."
+  default_prompt: "Use $codex-frontend-ui for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

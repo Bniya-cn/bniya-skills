@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播节目剪辑"
+  short_description: "把口播原片、逐字稿、字幕、多机位与 B-roll 编成口播节目。"
+  default_prompt: "使用 $codex-chatcut-talking-head-guide 完成这项口播节目剪辑任务。"

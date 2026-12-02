@@ -1,0 +1,6 @@
+interface:
+  display_name: "工作范围与证据"
+  short_description: "Keep multi-stage work on scope, limit context noise, and pres..."
+  default_prompt: "Use $codex-workflow-budget for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

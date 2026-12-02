@@ -1,0 +1,4 @@
+interface:
+  display_name: "创意图像草案"
+  short_description: "用于创意图像草案：根据目标素材与当前工具合同执行对应步骤，并检查实际交付。"
+  default_prompt: "使用 $codex-imagine 完成这项创意图像草案任务。"

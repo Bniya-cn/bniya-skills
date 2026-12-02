@@ -1,0 +1,4 @@
+interface:
+  display_name: "金融蜡烛图镜头"
+  short_description: "逐帧绘制金融 K 线和价格变化镜头；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-remotion-candlestick，完成这次的金融蜡烛图镜头。"

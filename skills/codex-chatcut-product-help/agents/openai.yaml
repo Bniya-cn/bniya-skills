@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑器功能说明"
+  short_description: "解释产品功能和操作方式；不等于具备所有功能的权限。"
+  default_prompt: "使用 $codex-chatcut-product-help 完成这项剪辑器功能说明任务。"

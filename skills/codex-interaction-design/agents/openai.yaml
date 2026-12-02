@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互状态与反馈"
+  short_description: "规划界面的触发、反馈、状态和恢复，产物偏交互行为设计。"
+  default_prompt: "使用 $codex-interaction-design 完成这项交互状态与反馈任务。"

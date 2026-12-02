@@ -1,0 +1,6 @@
+interface:
+  display_name: "定位、增长与业务分析"
+  short_description: "Select a pricing, positioning, growth or strategy framework f..."
+  default_prompt: "Use $codex-product-strategy for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

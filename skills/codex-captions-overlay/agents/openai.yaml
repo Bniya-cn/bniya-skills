@@ -1,0 +1,4 @@
+interface:
+  display_name: "已有视频字幕叠加"
+  short_description: "针对「已有视频字幕叠加」：在既有画面上叠放字幕；需时间轴和文字来源。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-captions-overlay 完成这项已有视频字幕叠加任务。"

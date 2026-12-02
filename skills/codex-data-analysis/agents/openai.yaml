@@ -1,0 +1,6 @@
+interface:
+  display_name: "数据与实验分析"
+  short_description: "Analyze metrics, cohorts, experiments and SQL results with ex..."
+  default_prompt: "Use $codex-data-analysis for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品演示录屏"
+  short_description: "将桌面实际操作录成素材供宣传或演示；需要已授予系统录屏权限。"
+  default_prompt: "使用 $codex-chatcut-auto-screen-recorder 完成这项产品演示录屏任务。"

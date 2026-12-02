@@ -1,0 +1,6 @@
+interface:
+  display_name: "简历与岗位证据"
+  short_description: "用用户授权的真实经历和仓库证据调整简历，或评审与岗位要求的匹配度。"
+  default_prompt: "Use $codex-resume for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

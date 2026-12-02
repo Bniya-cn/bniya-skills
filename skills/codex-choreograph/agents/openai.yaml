@@ -1,0 +1,4 @@
+interface:
+  display_name: "多元素动效编排"
+  short_description: "安排图标、文字、容器的先后与重叠，让观众看懂变化顺序"
+  default_prompt: "请使用 $codex-choreograph，完成这次的多元素动效编排。"

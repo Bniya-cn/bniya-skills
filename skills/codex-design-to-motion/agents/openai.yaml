@@ -1,0 +1,4 @@
+interface:
+  display_name: "静态设计转动态镜头"
+  short_description: "将已定稿的平面布局转成动效，兼顾原设计保真、运动和导出。"
+  default_prompt: "使用 $codex-design-to-motion 完成这项静态设计转动态镜头任务。"

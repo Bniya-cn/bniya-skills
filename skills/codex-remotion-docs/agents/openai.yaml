@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion 接口核对"
+  short_description: "查 Remotion 文档与 API；不生成动画。"
+  default_prompt: "使用 $codex-remotion-docs 完成这项Remotion 接口核对任务。"

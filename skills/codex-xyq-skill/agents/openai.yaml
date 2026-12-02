@@ -1,0 +1,4 @@
+interface:
+  display_name: "画布与媒体作业"
+  short_description: "通过对应 CLI 管理画布、上传素材、出图出视频、查任务或执行超分等，不是本地视频引擎。"
+  default_prompt: "使用 $codex-xyq-skill 完成这项画布与媒体作业任务。"

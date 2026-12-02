@@ -1,0 +1,4 @@
+interface:
+  display_name: "工业粗野主义界面"
+  short_description: "为需要工业粗野主义风格的页面提供排版、构图与界面风格建议。"
+  default_prompt: "使用 $codex-industrial-brutalist-ui 完成这项工业粗野主义界面任务。"

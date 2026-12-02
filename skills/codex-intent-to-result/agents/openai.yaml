@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求翻译与验收"
+  short_description: "先问清你想看到的效果，再把回答翻译成实施和测试标准，做完用实际结果对照。"
+  default_prompt: "使用 $codex-intent-to-result，先问我想把这件事做成什么样，等我回答，再实施并按预期测试。"

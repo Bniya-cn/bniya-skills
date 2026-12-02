@@ -1,0 +1,6 @@
+interface:
+  display_name: "Git 交付"
+  short_description: "Handle requested branch, patch, PR or release work using the ..."
+  default_prompt: "Use $codex-git-delivery for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

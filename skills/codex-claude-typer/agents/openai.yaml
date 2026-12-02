@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词打字镜头"
+  short_description: "生成 Claude 风格的逐字输入视频；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-claude-typer，完成这次的提示词打字镜头。"

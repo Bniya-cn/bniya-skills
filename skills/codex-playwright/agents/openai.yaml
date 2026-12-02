@@ -1,0 +1,6 @@
+interface:
+  display_name: "浏览器回归"
+  short_description: "Use an available Playwright/Chrome runner for reproducible br..."
+  default_prompt: "Use $codex-playwright for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

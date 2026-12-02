@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维作品滚动墙"
+  short_description: "做多列循环滚动、带透视视差的 3D 作品墙；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-remotion-3d-ticker，完成这次的三维作品滚动墙。"

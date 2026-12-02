@@ -1,0 +1,4 @@
+interface:
+  display_name: "素材像素效果"
+  short_description: "按渲染合同创建可套用在素材上的像素处理或特效；不是自动剪辑。"
+  default_prompt: "使用 $codex-chatcut-create-pixel-processor 完成这项素材像素效果任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 镜头组件选用"
+  short_description: "查找、添加或维护 HyperFrames 的组件和镜头块，供项目复用。"
+  default_prompt: "使用 $codex-hyperframes-registry 完成这项HTML 镜头组件选用任务。"

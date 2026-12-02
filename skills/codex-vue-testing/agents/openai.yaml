@@ -1,0 +1,6 @@
+interface:
+  display_name: "Vue 交互测试"
+  short_description: "Test Vue components and composables against their real event,..."
+  default_prompt: "Use $codex-vue-testing for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

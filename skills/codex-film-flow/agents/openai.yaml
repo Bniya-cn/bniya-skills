@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品视频制作"
+  short_description: "按交付目标选择策划、制作和验收阶段，复用已确认的素材与工程。"
+  default_prompt: "用 $codex-film-flow 把这个真实功能做成可重渲的产品短片。"

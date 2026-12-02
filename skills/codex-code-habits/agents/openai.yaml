@@ -1,0 +1,6 @@
+interface:
+  display_name: "最小实现与代码习惯"
+  short_description: "Implement a scoped feature or simplify an affected code path ..."
+  default_prompt: "Use $codex-code-habits for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

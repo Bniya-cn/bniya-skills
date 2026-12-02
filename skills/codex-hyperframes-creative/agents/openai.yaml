@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 镜头美术方案"
+  short_description: "按构图、色板、模板选择镜头表现，把创意要求落成画面。"
+  default_prompt: "使用 $codex-hyperframes-creative 完成这项HTML 镜头美术方案任务。"

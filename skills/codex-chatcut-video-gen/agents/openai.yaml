@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑工程视频生成"
+  short_description: "把提示词和参考素材交给已支持的视频模型，然后检查和组装返回镜头；非纯代码生成。"
+  default_prompt: "使用 $codex-chatcut-video-gen 完成这项剪辑工程视频生成任务。"

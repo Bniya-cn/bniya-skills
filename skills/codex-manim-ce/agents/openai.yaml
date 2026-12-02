@@ -1,0 +1,4 @@
+interface:
+  display_name: "图形原理讲解动画"
+  short_description: "把图形、坐标、步骤渲成讲解动画。当前 PATH 未发现 LaTeX，依赖 TeX 的公式路径待补"
+  default_prompt: "请使用 $codex-manim-ce，完成这次的图形原理讲解动画。"

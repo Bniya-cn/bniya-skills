@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌资产套件"
+  short_description: "整理可重复使用的品牌套件；现有物料和使用权限决定可覆盖多少品牌场景。"
+  default_prompt: "使用 $codex-brandkit 完成这项品牌资产套件任务。"

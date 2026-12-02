@@ -1,0 +1,6 @@
+interface:
+  display_name: "本机工具与命令行"
+  short_description: "Find an installed CLI, integration or local agent service and..."
+  default_prompt: "Use $codex-cli-tools for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

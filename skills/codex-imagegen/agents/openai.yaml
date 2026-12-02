@@ -1,0 +1,6 @@
+interface:
+  display_name: "图像生成与编辑"
+  short_description: "Generate or edit raster images when the task benefits from AI..."
+  default_prompt: "Use $codex-imagegen for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

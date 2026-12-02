@@ -1,0 +1,6 @@
+interface:
+  display_name: "演示文稿制作"
+  short_description: "Read, create or edit presentations. Default to Spaces; follow the routing rule"
+  default_prompt: "使用 $codex-presentations 处理这项任务，并核对实际结果。"
+policy:
+  allow_implicit_invocation: true

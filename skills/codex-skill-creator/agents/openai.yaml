@@ -1,0 +1,6 @@
+interface:
+  display_name: "编写技能"
+  short_description: "Create or update a Codex skill with appropriately scoped inst..."
+  default_prompt: "Use $codex-skill-creator for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

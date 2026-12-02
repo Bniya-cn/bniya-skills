@@ -1,0 +1,2531 @@
+{
+  "skills": [
+    {
+      "id": "codex-3d-chladni-render",
+      "title": "音频驱动克拉尼粒子",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-animate",
+      "title": "界面过渡实现",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-animate-expo",
+      "title": "移动原生动效",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-animation-performance",
+      "title": "动效掉帧排查",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-animation-vocabulary",
+      "title": "动效术语辨认",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-api-contracts",
+      "title": "接口与数据契约",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-apple-design",
+      "title": "苹果界面手感",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-ask-emil",
+      "title": "交互动效技能选择",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-animate",
+        "codex-animation-performance",
+        "codex-animation-vocabulary",
+        "codex-choreograph",
+        "codex-emil-review-animations",
+        "codex-gestures",
+        "codex-improve-animations"
+      ]
+    },
+    {
+      "id": "codex-ask-sonner",
+      "title": "消息提示与反馈",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-awesome-design-md",
+      "title": "品牌视觉规范选取",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "VoltAgent/awesome-design-md",
+      "requires": []
+    },
+    {
+      "id": "codex-banner-design",
+      "title": "营销横幅与尺寸适配",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-bazi",
+      "title": "Codex 八字文化排盘",
+      "category": "其他专业技能",
+      "edition": "含许可与配套资源",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-blender-art-engineer",
+      "title": "可编辑三维场景",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-blender-geometry-specialist",
+      "title": "三维几何专项",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": [
+        "codex-blender-art-engineer"
+      ]
+    },
+    {
+      "id": "codex-blender-gltf-threejs-pipeline",
+      "title": "三维资产交给网页",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-blender-art-engineer",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-blender-lookdev-specialist",
+      "title": "三维材质专项",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": [
+        "codex-blender-art-engineer"
+      ]
+    },
+    {
+      "id": "codex-blender-modeler",
+      "title": "可编辑模型制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-blender-art-engineer",
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-blender-visual-critic",
+      "title": "三维画面独立评审",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": [
+        "codex-blender-art-engineer"
+      ]
+    },
+    {
+      "id": "codex-brand",
+      "title": "品牌视觉方向",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-brand-launch-video-star",
+      "title": "品牌产品发布短片",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-brandkit",
+      "title": "品牌资产套件",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-break-ui",
+      "title": "页面极端数据压测",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-canvas",
+      "title": "交互画布组件",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-captions-overlay",
+      "title": "已有视频字幕叠加",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-change-gates",
+      "title": "变更门禁",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-changelog-video",
+      "title": "版本更新演示片",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-chatcut-app-promo-guide",
+      "title": "应用发布片策划",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-audio-processing-gen",
+      "title": "声音效果制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-auto-screen-recorder",
+      "title": "产品演示录屏",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-caption-template-impl",
+      "title": "字幕模板制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-casting-director",
+      "title": "选角与形象连续性",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-create-motion-graphics",
+      "title": "剪辑器动态图形",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-create-pixel-processor",
+      "title": "素材像素效果",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-digital-human",
+      "title": "数字人口播",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-doctor",
+      "title": "剪辑工程故障诊断",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-image-gen",
+      "title": "剪辑工程图片生成",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-lipsync",
+      "title": "成片口型对齐",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-media-offer",
+      "title": "片段素材挑选",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-multicam-sync",
+      "title": "多机位对白对齐",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-music",
+      "title": "片中音乐制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-product-help",
+      "title": "剪辑器功能说明",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-replace-background",
+      "title": "视频背景替换",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-shotlist",
+      "title": "产品视频分镜表",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-skill-creator",
+      "title": "剪辑工作流沉淀",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-talking-head-guide",
+      "title": "口播节目剪辑",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-transcription",
+      "title": "素材时间码转写",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-ugc-ad-guide",
+      "title": "用户视角宣传片策划",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-video-gen",
+      "title": "剪辑工程视频生成",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-video-translation",
+      "title": "视频字幕与配音本地化",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-viral-video-cloner",
+      "title": "参考片结构改编",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-visual-analysis",
+      "title": "视频素材选段分析",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-voice",
+      "title": "产品旁白制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-voice-isolation",
+      "title": "原声人声分离",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-chatcut-web-browser",
+      "title": "视频资料网页核对",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-chatcut-widget-forms",
+      "title": "制作选项与素材确认",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-choreograph",
+      "title": "多元素动效编排",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-claude-typer",
+      "title": "提示词打字镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-cli-config",
+      "title": "codex-cli-config",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-cli-tools",
+      "title": "本机工具与命令行",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-cocos",
+      "title": "互动场景与游戏",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-code-habits",
+      "title": "最小实现与代码习惯",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-code-review",
+      "title": "代码审查",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-colab-operator",
+      "title": "远程渲染算力",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "googlecolab/google-colab-cli",
+      "requires": []
+    },
+    {
+      "id": "codex-colorize",
+      "title": "黑白渐变旋焦镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-complete-delivery",
+      "title": "codex-complete-delivery",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-computer-use",
+      "title": "Codex 浏览器与电脑操作",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-cut-the-curve",
+      "title": "镜头速度曲线",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-cutaway",
+      "title": "机械拆解镜头",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-mechanical-cutaway"
+      ]
+    },
+    {
+      "id": "codex-data-analysis",
+      "title": "数据与实验分析",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-debug",
+      "title": "故障定位",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-design",
+      "title": "品牌与界面视觉资产",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-design-system",
+      "title": "项目设计变量与组件规范",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-design-taste-frontend",
+      "title": "展示页视觉方向",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-design-taste-frontend-v1",
+      "title": "展示页视觉方向",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design-taste-frontend",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-design-to-motion",
+      "title": "静态设计转动态镜头",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-disney-animation-rule-skill",
+      "title": "角色与镜头动作表现",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-documents",
+      "title": "文档制作与渲染",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-editroom",
+      "title": "本地桌面剪辑",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "robbietilton/Editroom",
+      "requires": []
+    },
+    {
+      "id": "codex-ego-browser",
+      "title": "Ego 浏览器验收",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-embedded-captions",
+      "title": "字幕烧录与编码",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-emil-design-eng",
+      "title": "组件交互细节设计",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-emil-prototype",
+      "title": "多方案交互原型",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-emil-review-animations",
+      "title": "单个动效质量评审",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-evidence-research",
+      "title": "资料核查与研究",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-excel-live",
+      "title": "Excel 活动工作簿",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-faceless-explainer",
+      "title": "无出镜解说片",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-faster-whisper",
+      "title": "离线语音转写",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "SYSTRAN/faster-whisper",
+      "requires": []
+    },
+    {
+      "id": "codex-fe-build",
+      "title": "前端｜工程实现与跨端接入",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-api-contracts",
+        "codex-ego-browser",
+        "codex-fe-test",
+        "codex-page-testing",
+        "codex-uniapp",
+        "codex-vue-testing"
+      ]
+    },
+    {
+      "id": "codex-fe-flow",
+      "title": "前端开发｜总流程",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-fe-build",
+        "codex-fe-interact",
+        "codex-fe-motion",
+        "codex-fe-style",
+        "codex-fe-test",
+        "codex-fe-ui",
+        "codex-intent-to-result",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-fe-interact",
+      "title": "前端｜交互行为与手势",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-fe-build",
+        "codex-fe-motion",
+        "codex-gestures",
+        "codex-mobile-native",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-fe-motion",
+      "title": "前端｜动效设计与性能",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-animate",
+        "codex-animation-performance",
+        "codex-choreograph",
+        "codex-ego-browser",
+        "codex-fe-interact",
+        "codex-gsap-scrolltrigger",
+        "codex-page-testing",
+        "codex-review-animations"
+      ]
+    },
+    {
+      "id": "codex-fe-style",
+      "title": "前端｜页面风格与品牌",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-awesome-design-md",
+        "codex-design",
+        "codex-design-taste-frontend",
+        "codex-ego-browser",
+        "codex-fe-ui",
+        "codex-figma-delivery",
+        "codex-page-testing",
+        "codex-ui-ux-pro-max"
+      ]
+    },
+    {
+      "id": "codex-fe-test",
+      "title": "前端｜页面测试与验收",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-break-ui",
+        "codex-ego-browser",
+        "codex-page-testing",
+        "codex-vue-testing"
+      ]
+    },
+    {
+      "id": "codex-fe-ui",
+      "title": "前端｜页面设计与布局",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-fe-build",
+        "codex-fe-interact",
+        "codex-figma-delivery",
+        "codex-frontend-ui",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-figma-delivery",
+      "title": "Figma 设计与实现核对",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-film-deliver",
+      "title": "产品视频｜验收与交付",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-film-make",
+        "codex-film-qa"
+      ]
+    },
+    {
+      "id": "codex-film-flow",
+      "title": "产品视频制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-intent-to-result"
+      ]
+    },
+    {
+      "id": "codex-film-make",
+      "title": "产品视频｜镜头制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-film-deliver",
+        "codex-hyperframes",
+        "codex-media-tools",
+        "codex-remotion-engine",
+        "codex-video-model-workflow"
+      ]
+    },
+    {
+      "id": "codex-film-plan",
+      "title": "产品视频｜策划与分镜",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-film-make"
+      ]
+    },
+    {
+      "id": "codex-film-qa",
+      "title": "动效与成片验收",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-find-animation-opportunities",
+      "title": "页面动效机会评估",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-first-app",
+      "title": "本地应用首版",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-fisheye-motion",
+      "title": "鱼眼推镜与功能聚焦",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-frontend-builder",
+      "title": "React 页面组装",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-frontend-slides",
+      "title": "网页演示幻灯片",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-frontend-ui",
+      "title": "前端界面与交互",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-game-asset-catalog",
+      "title": "游戏素材选型",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-gbro-collage-broll",
+      "title": "纸拼贴口播插镜",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "pyang5166/gbro-collage-broll",
+      "requires": []
+    },
+    {
+      "id": "codex-general-video",
+      "title": "多镜头视频组装",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-motion-production"
+      ]
+    },
+    {
+      "id": "codex-gestures",
+      "title": "跟手拖拽与滑动",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-git-delivery",
+      "title": "Git 交付",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-gpt-taste",
+      "title": "视觉方向对照评议",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design-taste-frontend",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-gsap-core",
+      "title": "GSAP 时间线编排",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-gsap-performance",
+      "title": "GSAP 渲染性能",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-gsap-scrolltrigger",
+      "title": "codex-gsap-scrolltrigger",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-handoff",
+      "title": "codex-handoff",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-high-end-visual-design",
+      "title": "高完成度视觉打磨",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design-taste-frontend",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-huashu-motion",
+      "title": "可编辑动效导演",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-hyperframes",
+      "title": "HTML 视频制作",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-hyperframes-animation",
+      "title": "HTML 镜头运动编排",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-hyperframes-cli",
+      "title": "HTML 视频命令与渲染",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-hyperframes-core",
+      "title": "HTML 镜头工程结构",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-hyperframes-creative",
+      "title": "HTML 镜头美术方案",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-hyperframes-keyframes",
+      "title": "HTML 关键帧与时间插值",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-hyperframes-launches",
+      "title": "代码发布片案例拆解",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "heygen-com/hyperframes-launches",
+      "requires": []
+    },
+    {
+      "id": "codex-hyperframes-registry",
+      "title": "HTML 镜头组件选用",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-hyperframes"
+      ]
+    },
+    {
+      "id": "codex-image-processing",
+      "title": "镜头图片处理",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-image-to-code",
+      "title": "截图还原为组件",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-imagegen",
+      "title": "图像生成与编辑",
+      "category": "产品视频与媒体",
+      "edition": "含许可与配套资源",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-imagegen-frontend-mobile",
+      "title": "移动端界面概念图",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-imagegen",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-imagegen-frontend-web",
+      "title": "网页界面概念图",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-imagegen",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-imagine",
+      "title": "创意图像草案",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-imagegen"
+      ]
+    },
+    {
+      "id": "codex-impeccable",
+      "title": "界面评审与精修",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-improve-animations",
+      "title": "全站动效审计",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-industrial-brutalist-ui",
+      "title": "工业粗野主义界面",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-intent-to-result",
+      "title": "需求翻译与验收",
+      "category": "需求与总流程",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-fe-flow",
+        "codex-film-flow",
+        "codex-film-qa",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-interaction-design",
+      "title": "交互状态与反馈",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-jianying-editor",
+      "title": "剪映工程交接",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-landing-page-design",
+      "title": "落地页叙事与行动入口",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-design-taste-frontend",
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-learn-taste",
+      "title": "设计反馈沉淀",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-light-spotlight-render",
+      "title": "聚光灯文字揭示",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-magicui",
+      "title": "宣传页动效组件",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "magicuidesign/magicui",
+      "requires": []
+    },
+    {
+      "id": "codex-manim-ce",
+      "title": "图形原理讲解动画",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "Manim Community Edition",
+      "requires": []
+    },
+    {
+      "id": "codex-mechanical-cutaway",
+      "title": "机械剖面制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-media-tools",
+      "title": "媒体工具与素材",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-media-use",
+      "title": "媒体素材适配",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-meme-factory",
+      "title": "图文梗图制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-minimalist-ui",
+      "title": "极简界面与信息层级",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-mobile-native",
+      "title": "移动网页手感优化",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-motion-canvas",
+      "title": "程序化讲解动画",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "motion-canvas/motion-canvas",
+      "requires": []
+    },
+    {
+      "id": "codex-motion-design",
+      "title": "镜头动作意图",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-motion-doctrine",
+      "title": "镜头衔接规则",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-motion-graphics",
+      "title": "动态图形与信息包装",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-motion-production",
+      "title": "网页动画与视频制作",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-music-prompter",
+      "title": "音乐提示词",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-music-to-video",
+      "title": "音乐节拍剪辑",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-object-theatre",
+      "title": "展陈物件美术指导",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-onboard",
+      "title": "Codex 入门引导",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-oneone",
+      "title": "一对一会议纪要",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-openai-docs",
+      "title": "OpenAI 产品文档",
+      "category": "其他专业技能",
+      "edition": "含许可与配套资源",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-oversized-cursor",
+      "title": "大尺寸指针反馈",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-page-testing",
+      "title": "Try the Flow · 页面测试",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-papercraft",
+      "title": "纸艺立体场景",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-pdf",
+      "title": "PDF 制作与检查",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-perspective-illusion",
+      "title": "二维转三维透视镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-pick-ui-library",
+      "title": "前端组件选型",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-pixel2motion",
+      "title": "标志矢量重建与动效",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-playwright",
+      "title": "浏览器回归",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-pr-to-video",
+      "title": "代码变更演示片",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-presentations",
+      "title": "演示文稿制作",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-printed-curtain-render",
+      "title": "交互线帘图像装置",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-procedural-fish-render",
+      "title": "程序鱼群运动镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-product-discovery",
+      "title": "产品需求与用户研究",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-product-launch-video",
+      "title": "产品发布叙事",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-brand-launch-video-star",
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-product-strategy",
+      "title": "定位、增长与业务分析",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-prototype",
+      "title": "单任务可用性原型",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-pyjianyingdraft",
+      "title": "剪映可编辑分层草稿",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "GuanYixuan/pyJianYingDraft",
+      "requires": []
+    },
+    {
+      "id": "codex-read-special-images",
+      "title": "特殊格式图片读取",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-realesrgan",
+      "title": "截图与视频帧超分",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "xinntao/Real-ESRGAN",
+      "requires": []
+    },
+    {
+      "id": "codex-record-workflow",
+      "title": "记录操作流程",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-skill-creator"
+      ]
+    },
+    {
+      "id": "codex-redesign-existing-projects",
+      "title": "既有界面定向改版",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-impeccable",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-remotion-3d-ticker",
+      "title": "三维作品滚动墙",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-remotion-best-practices",
+      "title": "React 视频工程分工",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-candlestick",
+      "title": "金融蜡烛图镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-remotion-captions",
+      "title": "React 视频字幕编排",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-create",
+      "title": "React 视频工程搭建",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-docs",
+      "title": "Remotion 接口核对",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-elements",
+      "title": "视频组件库接入",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "remotion-dev/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-remotion-engine",
+      "title": "逐帧视频工程",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "Remotion CLI / 官方文档",
+      "requires": []
+    },
+    {
+      "id": "codex-remotion-interactivity",
+      "title": "视频参数与编辑面板",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-license",
+      "title": "Remotion 许可核对",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-maps",
+      "title": "地图路径与地理镜头",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-markup",
+      "title": "React 镜头画面排版",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-multimedia",
+      "title": "音视频素材属性探测",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-render",
+      "title": "React 合成编码导出",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-saas",
+      "title": "视频预览与渲染应用",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-studio",
+      "title": "React 时间线预览",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-to-hyperframes",
+      "title": "逐帧工程迁移到 HTML",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-upgrade",
+      "title": "Remotion 版本迁移",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-remotion-vinyl-player",
+      "title": "黑胶唱机产品镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-remove-animations",
+      "title": "冗余动效精简",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-requirements",
+      "title": "需求、计划与交付材料",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-resume",
+      "title": "简历与岗位证据",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-reverse-any-video",
+      "title": "参考片分镜拆解",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-review-animations",
+      "title": "codex-review-animations",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-ruler-progress-render",
+      "title": "标尺刻度进度镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-seam-craft",
+      "title": "镜头接缝修整",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-security-review",
+      "title": "防御性安全审查",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-seecut",
+      "title": "口播精剪与证据配画",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "YeJe-cpu/SeeCut",
+      "requires": []
+    },
+    {
+      "id": "codex-skill-creator",
+      "title": "编写技能",
+      "category": "其他专业技能",
+      "edition": "含许可与配套资源",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-skill-curation",
+      "title": "技能盘点与维护",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-skill-installer",
+      "title": "按要求安装技能",
+      "category": "其他专业技能",
+      "edition": "含许可与配套资源",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-slideshow",
+      "title": "图文幻灯视频",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-spreadsheets",
+      "title": "电子表格制作与分析",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-statusline",
+      "title": "Codex 状态栏",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-stitch-design-taste",
+      "title": "Codex Stitch 语义设计",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-style-sampling",
+      "title": "参考片风格提取",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-talking-head-recut",
+      "title": "口播去冗与节奏重剪",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser"
+      ]
+    },
+    {
+      "id": "codex-template-creation",
+      "title": "可复用模板制作",
+      "category": "其他专业技能",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-test-scenarios",
+      "title": "用户流程测试场景",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing",
+        "codex-test-strategy"
+      ]
+    },
+    {
+      "id": "codex-test-strategy",
+      "title": "回归与契约测试",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-theatre-js",
+      "title": "可视化关键帧时间线",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "theatre-js/theatre",
+      "requires": []
+    },
+    {
+      "id": "codex-threejs-earth-render",
+      "title": "三维地球航线",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-tts-prompter",
+      "title": "旁白提示词",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-ui-from-screenshot",
+      "title": "截图局部改版预览",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-ui-styling",
+      "title": "界面排版与样式",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-frontend-ui",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-ui-ux-pro-max",
+      "title": "界面规范选型",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-uniapp",
+      "title": "uni-app 与微信目标端",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-video-model-workflow",
+      "title": "视频模型工作流",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-visualize",
+      "title": "交互图解",
+      "category": "前端与交互",
+      "edition": "可移植专项",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-vue-testing",
+      "title": "Vue 交互测试",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-webdev-seo",
+      "title": "网页搜索可见性",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-webdev-worklocally",
+      "title": "本地网页启动与交付",
+      "category": "前端与交互",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-page-testing"
+      ]
+    },
+    {
+      "id": "codex-wechat-2d-render",
+      "title": "微信风对话镜头",
+      "category": "产品视频与媒体",
+      "edition": "可移植专项",
+      "source": "vibe-motion/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-workflow-budget",
+      "title": "工作范围与证据",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-write-swift",
+      "title": "原生应用工程实现",
+      "category": "前端与交互",
+      "edition": "含许可与配套资源",
+      "source": "emilkowalski/skills",
+      "requires": []
+    },
+    {
+      "id": "codex-writing-zh",
+      "title": "中文表达与编辑",
+      "category": "其他专业技能",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": []
+    },
+    {
+      "id": "codex-xyq-marketing-skill",
+      "title": "营销短片编排",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-video-model-workflow"
+      ]
+    },
+    {
+      "id": "codex-xyq-short-drama-skill",
+      "title": "短剧情节与分镜",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-video-model-workflow"
+      ]
+    },
+    {
+      "id": "codex-xyq-skill",
+      "title": "画布与媒体作业",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "codex-youtube-video-research",
+      "title": "视频参考调研",
+      "category": "产品视频与媒体",
+      "edition": "私有工作流",
+      "source": "",
+      "requires": [
+        "codex-ego-browser",
+        "codex-media-tools"
+      ]
+    },
+    {
+      "id": "try-the-flow",
+      "title": "真实流程试玩与检查",
+      "category": "前端与交互",
+      "edition": "作者公开原版",
+      "source": "Bniya-cn/try-the-flow@4e79b05020bbb95acf22abc1ea287df25f70f59f",
+      "requires": []
+    }
+  ],
+  "packs": {
+    "starter": [
+      "codex-intent-to-result",
+      "codex-fe-flow",
+      "codex-film-flow"
+    ],
+    "frontend": [
+      "codex-animate",
+      "codex-animate-expo",
+      "codex-animation-performance",
+      "codex-animation-vocabulary",
+      "codex-api-contracts",
+      "codex-apple-design",
+      "codex-ask-emil",
+      "codex-ask-sonner",
+      "codex-awesome-design-md",
+      "codex-banner-design",
+      "codex-blender-gltf-threejs-pipeline",
+      "codex-brand",
+      "codex-brandkit",
+      "codex-break-ui",
+      "codex-canvas",
+      "codex-choreograph",
+      "codex-cocos",
+      "codex-computer-use",
+      "codex-debug",
+      "codex-design",
+      "codex-design-system",
+      "codex-design-taste-frontend",
+      "codex-design-taste-frontend-v1",
+      "codex-disney-animation-rule-skill",
+      "codex-ego-browser",
+      "codex-emil-design-eng",
+      "codex-emil-prototype",
+      "codex-emil-review-animations",
+      "codex-fe-build",
+      "codex-fe-flow",
+      "codex-fe-interact",
+      "codex-fe-motion",
+      "codex-fe-style",
+      "codex-fe-test",
+      "codex-fe-ui",
+      "codex-figma-delivery",
+      "codex-find-animation-opportunities",
+      "codex-first-app",
+      "codex-frontend-builder",
+      "codex-frontend-slides",
+      "codex-frontend-ui",
+      "codex-gestures",
+      "codex-gpt-taste",
+      "codex-gsap-core",
+      "codex-gsap-performance",
+      "codex-gsap-scrolltrigger",
+      "codex-high-end-visual-design",
+      "codex-image-to-code",
+      "codex-imagegen-frontend-mobile",
+      "codex-imagegen-frontend-web",
+      "codex-impeccable",
+      "codex-improve-animations",
+      "codex-industrial-brutalist-ui",
+      "codex-interaction-design",
+      "codex-landing-page-design",
+      "codex-learn-taste",
+      "codex-magicui",
+      "codex-minimalist-ui",
+      "codex-mobile-native",
+      "codex-oversized-cursor",
+      "codex-page-testing",
+      "codex-pick-ui-library",
+      "codex-playwright",
+      "codex-prototype",
+      "codex-redesign-existing-projects",
+      "codex-remove-animations",
+      "codex-review-animations",
+      "codex-stitch-design-taste",
+      "codex-test-scenarios",
+      "codex-test-strategy",
+      "codex-ui-from-screenshot",
+      "codex-ui-styling",
+      "codex-ui-ux-pro-max",
+      "codex-uniapp",
+      "codex-visualize",
+      "codex-vue-testing",
+      "codex-webdev-seo",
+      "codex-webdev-worklocally",
+      "codex-write-swift",
+      "try-the-flow"
+    ],
+    "film": [
+      "codex-3d-chladni-render",
+      "codex-blender-art-engineer",
+      "codex-blender-geometry-specialist",
+      "codex-blender-lookdev-specialist",
+      "codex-blender-modeler",
+      "codex-blender-visual-critic",
+      "codex-brand-launch-video-star",
+      "codex-captions-overlay",
+      "codex-changelog-video",
+      "codex-chatcut-app-promo-guide",
+      "codex-chatcut-audio-processing-gen",
+      "codex-chatcut-auto-screen-recorder",
+      "codex-chatcut-caption-template-impl",
+      "codex-chatcut-casting-director",
+      "codex-chatcut-create-motion-graphics",
+      "codex-chatcut-create-pixel-processor",
+      "codex-chatcut-digital-human",
+      "codex-chatcut-doctor",
+      "codex-chatcut-image-gen",
+      "codex-chatcut-lipsync",
+      "codex-chatcut-media-offer",
+      "codex-chatcut-multicam-sync",
+      "codex-chatcut-music",
+      "codex-chatcut-product-help",
+      "codex-chatcut-replace-background",
+      "codex-chatcut-shotlist",
+      "codex-chatcut-skill-creator",
+      "codex-chatcut-talking-head-guide",
+      "codex-chatcut-transcription",
+      "codex-chatcut-ugc-ad-guide",
+      "codex-chatcut-video-gen",
+      "codex-chatcut-video-translation",
+      "codex-chatcut-viral-video-cloner",
+      "codex-chatcut-visual-analysis",
+      "codex-chatcut-voice",
+      "codex-chatcut-voice-isolation",
+      "codex-chatcut-web-browser",
+      "codex-chatcut-widget-forms",
+      "codex-claude-typer",
+      "codex-colab-operator",
+      "codex-colorize",
+      "codex-cut-the-curve",
+      "codex-cutaway",
+      "codex-design-to-motion",
+      "codex-editroom",
+      "codex-embedded-captions",
+      "codex-faceless-explainer",
+      "codex-faster-whisper",
+      "codex-film-deliver",
+      "codex-film-flow",
+      "codex-film-make",
+      "codex-film-plan",
+      "codex-film-qa",
+      "codex-fisheye-motion",
+      "codex-game-asset-catalog",
+      "codex-gbro-collage-broll",
+      "codex-general-video",
+      "codex-huashu-motion",
+      "codex-hyperframes",
+      "codex-hyperframes-animation",
+      "codex-hyperframes-cli",
+      "codex-hyperframes-core",
+      "codex-hyperframes-creative",
+      "codex-hyperframes-keyframes",
+      "codex-hyperframes-launches",
+      "codex-hyperframes-registry",
+      "codex-image-processing",
+      "codex-imagegen",
+      "codex-imagine",
+      "codex-jianying-editor",
+      "codex-light-spotlight-render",
+      "codex-manim-ce",
+      "codex-mechanical-cutaway",
+      "codex-media-tools",
+      "codex-media-use",
+      "codex-meme-factory",
+      "codex-motion-canvas",
+      "codex-motion-design",
+      "codex-motion-doctrine",
+      "codex-motion-graphics",
+      "codex-motion-production",
+      "codex-music-prompter",
+      "codex-music-to-video",
+      "codex-object-theatre",
+      "codex-papercraft",
+      "codex-perspective-illusion",
+      "codex-pixel2motion",
+      "codex-pr-to-video",
+      "codex-presentations",
+      "codex-printed-curtain-render",
+      "codex-procedural-fish-render",
+      "codex-product-launch-video",
+      "codex-pyjianyingdraft",
+      "codex-read-special-images",
+      "codex-realesrgan",
+      "codex-remotion-3d-ticker",
+      "codex-remotion-best-practices",
+      "codex-remotion-candlestick",
+      "codex-remotion-captions",
+      "codex-remotion-create",
+      "codex-remotion-docs",
+      "codex-remotion-elements",
+      "codex-remotion-engine",
+      "codex-remotion-interactivity",
+      "codex-remotion-license",
+      "codex-remotion-maps",
+      "codex-remotion-markup",
+      "codex-remotion-multimedia",
+      "codex-remotion-render",
+      "codex-remotion-saas",
+      "codex-remotion-studio",
+      "codex-remotion-to-hyperframes",
+      "codex-remotion-upgrade",
+      "codex-remotion-vinyl-player",
+      "codex-reverse-any-video",
+      "codex-ruler-progress-render",
+      "codex-seam-craft",
+      "codex-seecut",
+      "codex-slideshow",
+      "codex-style-sampling",
+      "codex-talking-head-recut",
+      "codex-theatre-js",
+      "codex-threejs-earth-render",
+      "codex-tts-prompter",
+      "codex-video-model-workflow",
+      "codex-wechat-2d-render",
+      "codex-xyq-marketing-skill",
+      "codex-xyq-short-drama-skill",
+      "codex-xyq-skill",
+      "codex-youtube-video-research"
+    ]
+  }
+}

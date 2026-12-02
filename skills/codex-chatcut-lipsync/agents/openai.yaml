@@ -1,0 +1,4 @@
+interface:
+  display_name: "成片口型对齐"
+  short_description: "使现有人物视频的口型跟最终音轨同步，需人物画面和最终声音。"
+  default_prompt: "使用 $codex-chatcut-lipsync 完成这项成片口型对齐任务。"

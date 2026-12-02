@@ -1,0 +1,4 @@
+interface:
+  display_name: "音视频素材属性探测"
+  short_description: "在浏览器端探测音视频的时长、尺寸等素材属性，供编排使用。"
+  default_prompt: "使用 $codex-remotion-multimedia 完成这项音视频素材属性探测任务。"

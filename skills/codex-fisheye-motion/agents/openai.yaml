@@ -1,0 +1,4 @@
+interface:
+  display_name: "鱼眼推镜与功能聚焦"
+  short_description: "在某个功能位置推镜，叠加鱼眼、扫描线和高亮，用来引导视线"
+  default_prompt: "请使用 $codex-fisheye-motion，完成这次的鱼眼推镜与功能聚焦。"

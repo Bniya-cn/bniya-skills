@@ -1,0 +1,4 @@
+interface:
+  display_name: "单任务可用性原型"
+  short_description: "制作验证想法所需的原型，目录同时区分界面和逻辑；不能代替生产实现。"
+  default_prompt: "使用 $codex-prototype 完成这项单任务可用性原型任务。"

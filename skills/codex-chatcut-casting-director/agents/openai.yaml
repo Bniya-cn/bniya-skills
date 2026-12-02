@@ -1,0 +1,4 @@
+interface:
+  display_name: "选角与形象连续性"
+  short_description: "管理角色、身份、素材与声音参考，为多镜头选角并维持一致性。"
+  default_prompt: "使用 $codex-chatcut-casting-director 完成这项选角与形象连续性任务。"

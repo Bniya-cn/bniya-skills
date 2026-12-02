@@ -1,0 +1,6 @@
+interface:
+  display_name: "按要求安装技能"
+  short_description: "Install Codex skills into $CODEX_HOME/skills from a curated l..."
+  default_prompt: "Use $codex-skill-installer for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: false

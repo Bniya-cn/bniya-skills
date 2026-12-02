@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 视频命令与渲染"
+  short_description: "用 CLI 建项目、检查组合、比较画面或渲染；命令和后端取决于实际环境。"
+  default_prompt: "使用 $codex-hyperframes-cli 完成这项HTML 视频命令与渲染任务。"

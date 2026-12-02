@@ -1,0 +1,6 @@
+interface:
+  display_name: "Try the Flow · 页面测试"
+  short_description: "Try real user journeys in pages, prototypes, tools and exports"
+  default_prompt: "Use $codex-page-testing to try the main user journey and tell me what worked, what failed and what you did not test."
+policy:
+  allow_implicit_invocation: true

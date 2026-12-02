@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频背景替换"
+  short_description: "在编辑器处理素材前景和背景替换；边缘、运动与遮挡需复核。"
+  default_prompt: "使用 $codex-chatcut-replace-background 完成这项视频背景替换任务。"

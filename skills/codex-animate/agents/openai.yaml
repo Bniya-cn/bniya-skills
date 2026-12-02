@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面过渡实现"
+  short_description: "写进出场和中断逻辑，选属性、曲线、时长，处理快速反复点击"
+  default_prompt: "请使用 $codex-animate，完成这次的界面过渡实现。"

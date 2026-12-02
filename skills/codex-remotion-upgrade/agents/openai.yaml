@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion 版本迁移"
+  short_description: "协调 Remotion 与配套包升级；不产生可见镜头。"
+  default_prompt: "使用 $codex-remotion-upgrade 完成这项Remotion 版本迁移任务。"

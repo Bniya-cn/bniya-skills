@@ -1,0 +1,6 @@
+interface:
+  display_name: "网页动画与视频制作"
+  short_description: "Choose and verify a motion implementation or existing video p..."
+  default_prompt: "Use $codex-motion-production for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

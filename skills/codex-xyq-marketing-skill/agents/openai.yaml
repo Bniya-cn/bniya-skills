@@ -1,0 +1,4 @@
+interface:
+  display_name: "营销短片编排"
+  short_description: "根据产品信息编排并制作营销视频；依赖对应服务授权与素材。"
+  default_prompt: "使用 $codex-xyq-marketing-skill 完成这项营销短片编排任务。"

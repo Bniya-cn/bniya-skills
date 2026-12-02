@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌视觉方向"
+  short_description: "整理品牌视觉方向、颜色、字体及其应用；属于视觉指导入口。"
+  default_prompt: "使用 $codex-brand 完成这项品牌视觉方向任务。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Figma 设计与实现核对"
+  short_description: "Use Figma evidence or a supplied design export to implement o..."
+  default_prompt: "Use $codex-figma-delivery for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

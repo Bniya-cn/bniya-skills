@@ -1,0 +1,4 @@
+interface:
+  display_name: "多机位对白对齐"
+  short_description: "针对「多机位对白对齐」：对比多机位或录音素材的转写，并分析同步偏移。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-chatcut-multicam-sync 完成这项多机位对白对齐任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "截图还原为组件"
+  short_description: "把截图中的布局与层级还原成可编辑界面；截图本身不能交代隐藏状态或交互规则。"
+  default_prompt: "使用 $codex-image-to-code 完成这项截图还原为组件任务。"

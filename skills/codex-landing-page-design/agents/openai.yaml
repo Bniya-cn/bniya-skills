@@ -1,0 +1,4 @@
+interface:
+  display_name: "落地页叙事与行动入口"
+  short_description: "针对「落地页叙事与行动入口」：组织落地页主视觉、产品卖点、内容段落和行动入口。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-landing-page-design 完成这项落地页叙事与行动入口任务。"

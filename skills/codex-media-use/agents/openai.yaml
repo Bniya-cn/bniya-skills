@@ -1,0 +1,4 @@
+interface:
+  display_name: "媒体素材适配"
+  short_description: "组织素材、音频、调色和处理方案，供镜头合成复用；不等于授权素材库。"
+  default_prompt: "使用 $codex-media-use 完成这项媒体素材适配任务。"

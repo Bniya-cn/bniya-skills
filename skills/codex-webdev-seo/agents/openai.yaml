@@ -1,0 +1,4 @@
+interface:
+  display_name: "网页搜索可见性"
+  short_description: "Manus 网页 SEO 入口，不是跨端页面验收。"
+  default_prompt: "使用 $codex-webdev-seo 完成这项网页搜索可见性任务。"

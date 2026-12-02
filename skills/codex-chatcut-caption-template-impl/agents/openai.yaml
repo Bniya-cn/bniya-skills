@@ -1,0 +1,4 @@
+interface:
+  display_name: "字幕模板制作"
+  short_description: "针对「字幕模板制作」：实现可在编辑器中复用的字幕样式与动态图形模板。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-chatcut-caption-template-impl 完成这项字幕模板制作任务。"

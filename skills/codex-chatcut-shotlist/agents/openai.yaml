@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品视频分镜表"
+  short_description: "将叙事拆成带覆盖关系、连续性要求和镜头描述的分镜清单。"
+  default_prompt: "使用 $codex-chatcut-shotlist 完成这项产品视频分镜表任务。"

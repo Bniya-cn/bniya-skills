@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互线帘图像装置"
+  short_description: "把图织进独立摆动的线帘；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-printed-curtain-render，完成这次的交互线帘图像装置。"

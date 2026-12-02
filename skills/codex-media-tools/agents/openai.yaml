@@ -1,0 +1,6 @@
+interface:
+  display_name: "媒体工具与素材"
+  short_description: "Select a real installed media tool for image, audio, captions..."
+  default_prompt: "Use $codex-media-tools for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

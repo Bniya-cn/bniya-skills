@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸拼贴口播插镜"
+  short_description: "先拟视觉隐喻，批准后生成纸拼贴静帧，再批准才生成视频"
+  default_prompt: "请使用 $codex-gbro-collage-broll，完成这次的纸拼贴口播插镜。"

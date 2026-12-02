@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维几何专项"
+  short_description: "Internal Blender geometry specialist, loaded only by codex-blender-art-enginee"
+  default_prompt: "使用 $codex-blender-geometry-specialist 处理这项任务，并核对实际结果。"

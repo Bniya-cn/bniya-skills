@@ -1,0 +1,4 @@
+interface:
+  display_name: "音乐节拍剪辑"
+  short_description: "从节拍与段落安排蒙太奇、分镜并组装画面；需音乐输入和有权使用的资产。"
+  default_prompt: "使用 $codex-music-to-video 完成这项音乐节拍剪辑任务。"

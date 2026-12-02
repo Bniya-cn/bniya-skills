@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 镜头运动编排"
+  short_description: "在 HyperFrames 组合中实现元素运动与时间轴；属框架专项，不是独立模板库。"
+  default_prompt: "使用 $codex-hyperframes-animation 完成这项HTML 镜头运动编排任务。"

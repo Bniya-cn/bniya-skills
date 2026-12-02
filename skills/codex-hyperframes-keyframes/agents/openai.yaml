@@ -1,0 +1,4 @@
+interface:
+  display_name: "HTML 关键帧与时间插值"
+  short_description: "在关键时间点定义位置、透明度等属性，构成可控的动画段落。"
+  default_prompt: "使用 $codex-hyperframes-keyframes 完成这项HTML 关键帧与时间插值任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "程序化讲解动画"
+  short_description: "用 TypeScript 写程序动画并在时间线编辑器预览"
+  default_prompt: "请使用 $codex-motion-canvas，完成这次的程序化讲解动画。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "字幕烧录与编码"
+  short_description: "针对「字幕烧录与编码」：用可选择的字体、主题和布局将字幕嵌入画面。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-embedded-captions 完成这项字幕烧录与编码任务。"

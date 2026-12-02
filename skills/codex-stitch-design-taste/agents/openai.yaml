@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Stitch 语义设计"
+  short_description: "按七部分结构编写包含精确值、响应式与动效合同的语义设计文档"
+  default_prompt: "使用 $codex-stitch-design-taste 基于当前项目合同生成完整的语义 DESIGN.md。"

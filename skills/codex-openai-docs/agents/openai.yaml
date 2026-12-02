@@ -1,0 +1,6 @@
+interface:
+  display_name: "OpenAI 产品文档"
+  short_description: "API first-timers, Codex/Work Q&A. If the user already has an ..."
+  default_prompt: "Use $codex-openai-docs for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

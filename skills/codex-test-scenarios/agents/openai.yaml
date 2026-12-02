@@ -1,0 +1,4 @@
+interface:
+  display_name: "用户流程测试场景"
+  short_description: "整理主流程、边界与失败情形作为测试场景；没有执行页面就没有验收结果。"
+  default_prompt: "使用 $codex-test-scenarios 完成这项用户流程测试场景任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端｜页面风格与品牌"
+  short_description: "从产品品牌、已批准参考和受众出发，确定能在页面上复用的视觉选择。"
+  default_prompt: "使用 $codex-fe-style 根据现有品牌给这个页面定视觉方向，说明字体、色彩、图像和取舍。"

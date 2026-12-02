@@ -1,0 +1,4 @@
+interface:
+  display_name: "镜头衔接规则"
+  short_description: "整理动作原则，附有镜头衔接检查和标记脚本；作用偏流程校验。"
+  default_prompt: "使用 $codex-motion-doctrine 完成这项镜头衔接规则任务。"

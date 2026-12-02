@@ -1,0 +1,4 @@
+interface:
+  display_name: "Try the Flow"
+  short_description: "Try a real user journey and check where it ends"
+  default_prompt: "Use $try-the-flow to try the main thing someone would do with this project and tell me what actually worked."

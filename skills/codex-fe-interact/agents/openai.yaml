@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端｜交互行为与手势"
+  short_description: "梳理点击、焦点、拖拽与取消的行为合同，验证用户可完成并恢复操作。"
+  default_prompt: "使用 $codex-fe-interact 修复这个抽屉的拖拽、取消与焦点恢复，保留已有业务状态。"

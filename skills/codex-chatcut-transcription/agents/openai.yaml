@@ -1,0 +1,4 @@
+interface:
+  display_name: "素材时间码转写"
+  short_description: "把音视频对白变成带定位的逐字稿，为字幕与文本剪辑提供依据。"
+  default_prompt: "使用 $codex-chatcut-transcription 完成这项素材时间码转写任务。"

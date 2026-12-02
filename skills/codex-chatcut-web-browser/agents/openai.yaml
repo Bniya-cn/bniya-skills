@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频资料网页核对"
+  short_description: "用于视频资料网页核对：根据目标素材与当前工具合同执行对应步骤，并检查实际交付。"
+  default_prompt: "使用 $codex-chatcut-web-browser 完成这项视频资料网页核对任务。"

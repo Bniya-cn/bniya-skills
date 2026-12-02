@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌视觉规范选取"
+  short_description: "从本机 84 份真实产品 DESIGN.md 里挑一份作视觉参照"
+  default_prompt: "请使用 $codex-awesome-design-md，完成这次的品牌视觉规范选取。"

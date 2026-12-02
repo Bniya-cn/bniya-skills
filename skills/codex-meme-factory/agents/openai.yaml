@@ -1,0 +1,4 @@
+interface:
+  display_name: "图文梗图制作"
+  short_description: "针对「图文梗图制作」：将文字与图像编排为梗图，可作社交素材或视频插图。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-meme-factory 完成这项图文梗图制作任务。"

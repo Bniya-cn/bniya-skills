@@ -1,0 +1,4 @@
+interface:
+  display_name: "页面极端数据压测"
+  short_description: "塞入极长中文、空数据、大数字等，找出溢出、遮挡和无法操作的状态"
+  default_prompt: "请使用 $codex-break-ui，完成这次的页面极端数据压测。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "React 合成编码导出"
+  short_description: "将指定 Remotion 合成导出为视频或静帧；实际编码配置决定交付格式。"
+  default_prompt: "使用 $codex-remotion-render 完成这项React 合成编码导出任务。"

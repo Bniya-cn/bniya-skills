@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计反馈沉淀"
+  short_description: "把被认可的改法和原因写成项目规范或可检查的规则；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-learn-taste，完成这次的设计反馈沉淀。"

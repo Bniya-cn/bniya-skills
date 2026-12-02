@@ -1,0 +1,6 @@
+interface:
+  display_name: "回归与契约测试"
+  short_description: "Pick meaningful tests for logic, contracts, integrated UI and..."
+  default_prompt: "Use $codex-test-strategy for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

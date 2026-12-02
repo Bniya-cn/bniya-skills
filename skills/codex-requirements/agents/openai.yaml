@@ -1,0 +1,6 @@
+interface:
+  display_name: "需求、计划与交付材料"
+  short_description: "Translate PRDs and handoffs into traceable behavior, responsi..."
+  default_prompt: "Use $codex-requirements for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

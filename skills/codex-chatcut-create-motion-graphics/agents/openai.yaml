@@ -1,0 +1,4 @@
+interface:
+  display_name: "剪辑器动态图形"
+  short_description: "在编辑器内制作文字、图形、叠加层和可重复使用的动效组件。"
+  default_prompt: "使用 $codex-chatcut-create-motion-graphics 完成这项剪辑器动态图形任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考片分镜拆解"
+  short_description: "按参考视频拆解方式与可复用做法，作为重做依据；不能保证素材或权利可复用。"
+  default_prompt: "使用 $codex-reverse-any-video 完成这项参考片分镜拆解任务。"

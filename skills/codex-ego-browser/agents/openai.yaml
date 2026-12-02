@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ego 浏览器验收"
+  short_description: "Use the installed Ego browser when selected or when its existing session is ne"
+  default_prompt: "使用 $codex-ego-browser 处理这项任务，并核对实际结果。"

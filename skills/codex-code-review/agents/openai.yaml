@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码审查"
+  short_description: "Review an actual diff or PR for concrete regressions, scope v..."
+  default_prompt: "Use $codex-code-review for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

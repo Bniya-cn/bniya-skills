@@ -1,0 +1,4 @@
+interface:
+  display_name: "三维地球航线"
+  short_description: "输出三维地球飞线、航线动画或帧序列；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-threejs-earth-render，完成这次的三维地球航线。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 入门引导"
+  short_description: "通过简短问答复用背景并引导设置、新项目、自动化或已有项目"
+  default_prompt: "使用 $codex-onboard 带我选择一个具体目标并给出可直接执行的下一步提示词。"
+policy:
+  allow_implicit_invocation: false

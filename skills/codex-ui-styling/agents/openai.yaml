@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面排版与样式"
+  short_description: "处理组件与页面的视觉样式，着重字体、色彩、边框、间距及响应式表现。"
+  default_prompt: "使用 $codex-ui-styling 完成这项界面排版与样式任务。"

@@ -1,0 +1,6 @@
+interface:
+  display_name: "故障定位"
+  short_description: "Diagnose a reported regression, bad response, timing issue or..."
+  default_prompt: "Use $codex-debug for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

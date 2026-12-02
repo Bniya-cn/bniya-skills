@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex-complete-delivery"
+  short_description: "处理要求完整交付、禁止删减或跨多轮持续的任务，逐项追踪原始范围、产物和真实验收，避免用简化版本替代目标。"
+  default_prompt: "使用 $codex-complete-delivery 按当前任务范围完成工作，并提供实际证据。"

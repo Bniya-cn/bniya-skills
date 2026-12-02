@@ -1,0 +1,6 @@
+interface:
+  display_name: "动效与成片验收"
+  short_description: "用成片和真实帧检查节奏、连续性、中文字、内容顺序与交付格式。"
+  default_prompt: "Use $codex-film-qa for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

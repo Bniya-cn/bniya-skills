@@ -1,0 +1,4 @@
+interface:
+  display_name: "消息提示与反馈"
+  short_description: "接入 Sonner，做加载→成功或失败、更新与关闭，以及分层显示"
+  default_prompt: "请使用 $codex-ask-sonner，完成这次的消息提示与反馈。"

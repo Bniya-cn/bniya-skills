@@ -1,0 +1,4 @@
+interface:
+  display_name: "苹果界面手感"
+  short_description: "把字体层级、材质深度、弹性和反馈落实到 Web 界面"
+  default_prompt: "请使用 $codex-apple-design，完成这次的苹果界面手感。"

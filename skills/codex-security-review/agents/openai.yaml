@@ -1,0 +1,6 @@
+interface:
+  display_name: "防御性安全审查"
+  short_description: "Review owned code, configuration, dependencies and authorizat..."
+  default_prompt: "Use $codex-security-review for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

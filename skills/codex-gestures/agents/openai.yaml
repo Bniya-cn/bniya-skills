@@ -1,0 +1,4 @@
+interface:
+  display_name: "跟手拖拽与滑动"
+  short_description: "实现跟手拖拽、松手吸附、滑动关闭与中途重新接管；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-gestures，完成这次的跟手拖拽与滑动。"

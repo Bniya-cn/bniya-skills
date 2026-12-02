@@ -1,0 +1,4 @@
+interface:
+  display_name: "React 视频工程搭建"
+  short_description: "创建 Remotion 工程与布局骨架，需要另做真实镜头。"
+  default_prompt: "使用 $codex-remotion-create 完成这项React 视频工程搭建任务。"

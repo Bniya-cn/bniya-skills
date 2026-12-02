@@ -1,0 +1,6 @@
+interface:
+  display_name: "纸艺立体场景"
+  short_description: "Builds games, interactive scenes, web pages, animations and videos (any format"
+  default_prompt: "使用 $codex-papercraft 处理这项任务，并核对实际结果。"
+policy:
+  allow_implicit_invocation: true

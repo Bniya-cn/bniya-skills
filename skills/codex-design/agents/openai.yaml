@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌与界面视觉资产"
+  short_description: "Create brand identity, tokens, UI styling, banners, SVG icons and HTML present"
+  default_prompt: "使用 $codex-design 处理这项任务，并核对实际结果。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "极简界面与信息层级"
+  short_description: "针对「极简界面与信息层级」：指导低装饰界面的层级、留白、对齐和信息密度。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-minimalist-ui 完成这项极简界面与信息层级任务。"

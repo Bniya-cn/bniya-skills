@@ -1,0 +1,6 @@
+interface:
+  display_name: "资料核查与研究"
+  short_description: "Research a question with primary sources, dates and an explic..."
+  default_prompt: "Use $codex-evidence-research for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

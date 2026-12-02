@@ -1,0 +1,4 @@
+interface:
+  display_name: "用户视角宣传片策划"
+  short_description: "针对「用户视角宣传片策划」：按品类组织 UGC 广告的卖点、脚本和拍摄素材。按当前项目的真实产物核验结果。"
+  default_prompt: "使用 $codex-chatcut-ugc-ad-guide 完成这项用户视角宣传片策划任务。"

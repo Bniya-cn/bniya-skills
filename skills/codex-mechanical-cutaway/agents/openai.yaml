@@ -1,0 +1,6 @@
+interface:
+  display_name: "机械剖面制作"
+  short_description: "从已批准参考中拆解外壳、内部几何、材料和镜头，按真实可见性验收。"
+  default_prompt: "Use $codex-mechanical-cutaway for the requested task and report the result and its evidence."
+policy:
+  allow_implicit_invocation: true

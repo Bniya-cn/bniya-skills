@@ -1,0 +1,4 @@
+interface:
+  display_name: "地图路径与地理镜头"
+  short_description: "在 Remotion 中做地图、路径等地理叙事镜头；地图服务或底图按方案另配。"
+  default_prompt: "使用 $codex-remotion-maps 完成这项地图路径与地理镜头任务。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考片风格提取"
+  short_description: "提取参考片的风格要素供新内容重用；不是直接复制整条原片。"
+  default_prompt: "使用 $codex-style-sampling 完成这项参考片风格提取任务。"

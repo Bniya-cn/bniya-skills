@@ -1,0 +1,4 @@
+interface:
+  display_name: "GSAP 渲染性能"
+  short_description: "定位和改善 GSAP 动画的帧率、布局和渲染成本。"
+  default_prompt: "使用 $codex-gsap-performance 完成这项GSAP 渲染性能任务。"

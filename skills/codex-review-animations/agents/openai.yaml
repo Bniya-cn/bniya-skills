@@ -1,0 +1,4 @@
+interface:
+  display_name: "codex-review-animations"
+  short_description: "评审交互和滚动动画的正确性、视觉连续、可中断性、响应式与性能，保留用户要求的完整效果。"
+  default_prompt: "使用 $codex-review-animations 按当前任务范围完成工作，并提供实际证据。"

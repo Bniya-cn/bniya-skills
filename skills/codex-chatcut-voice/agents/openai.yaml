@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品旁白制作"
+  short_description: "生成配音和调整表达；已授权音色与当前服务能力决定可用选择。"
+  default_prompt: "使用 $codex-chatcut-voice 完成这项产品旁白制作任务。"

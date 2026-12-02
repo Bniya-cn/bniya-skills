@@ -1,0 +1,4 @@
+interface:
+  display_name: "组件交互细节设计"
+  short_description: "细调按钮按压、悬浮层弹出位置、提示出现的时间，让组件反馈更清楚"
+  default_prompt: "请使用 $codex-emil-design-eng，完成这次的组件交互细节设计。"

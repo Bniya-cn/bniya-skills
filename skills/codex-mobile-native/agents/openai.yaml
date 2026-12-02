@@ -1,0 +1,4 @@
+interface:
+  display_name: "移动网页手感优化"
+  short_description: "解决安全区遮挡、点按残留、键盘或视口高度和滚动手感"
+  default_prompt: "请使用 $codex-mobile-native，完成这次的移动网页手感优化。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频素材选段分析"
+  short_description: "分析画面、镜头变化和可用片段，为剪辑选段提供依据。"
+  default_prompt: "使用 $codex-chatcut-visual-analysis 完成这项视频素材选段分析任务。"

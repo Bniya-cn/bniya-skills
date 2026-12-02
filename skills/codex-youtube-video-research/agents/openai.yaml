@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频参考调研"
+  short_description: "Manus 的 YouTube 视频调研入口，适合找参考，不等于生成视频。"
+  default_prompt: "使用 $codex-youtube-video-research 完成这项视频参考调研任务。"

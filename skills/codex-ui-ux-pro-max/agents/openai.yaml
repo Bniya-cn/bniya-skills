@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面规范选型"
+  short_description: "Search the bundled UI/UX database for palettes, fonts, charts, accessibility, "
+  default_prompt: "使用 $codex-ui-ux-pro-max 处理这项任务，并核对实际结果。"

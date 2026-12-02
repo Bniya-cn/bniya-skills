@@ -1,0 +1,4 @@
+interface:
+  display_name: "截图局部改版预览"
+  short_description: "Gemini 专用：根据一张截图加一句修改意见实现界面变化，交回可点击的演示。"
+  default_prompt: "使用 $codex-ui-from-screenshot 完成这项截图局部改版预览任务。"

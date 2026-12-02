@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人口播"
+  short_description: "根据已授权的人物和音频生成出镜数字人口播；依赖生成服务。"
+  default_prompt: "使用 $codex-chatcut-digital-human 完成这项数字人口播任务。"

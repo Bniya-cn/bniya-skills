@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧情节与分镜"
+  short_description: "把剧本变成角色、场景、故事板、分镜与合成短剧；模型与服务另需可用。"
+  default_prompt: "使用 $codex-xyq-short-drama-skill 完成这项短剧情节与分镜任务。"

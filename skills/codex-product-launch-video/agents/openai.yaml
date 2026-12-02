@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品发布叙事"
+  short_description: "把产品介绍组织成带脚本、视觉设计、转场与合成环节的发布视频。"
+  default_prompt: "使用 $codex-product-launch-video 完成这项产品发布叙事任务。"

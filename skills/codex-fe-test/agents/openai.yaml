@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端｜页面测试与验收"
+  short_description: "从真实入口执行关键路径，观察交互后状态，区分模拟、真机和真实数据证据。"
+  default_prompt: "使用 $codex-fe-test 按用户操作路径验收这个页面，列明已经观察到的结果和未覆盖平台。"

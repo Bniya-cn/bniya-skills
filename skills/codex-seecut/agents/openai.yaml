@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播精剪与证据配画"
+  short_description: "编排字幕、卡片、节奏和音效，目标是成片与分层工程；按任务范围交付，并核对实际结果是否符合要求"
+  default_prompt: "请使用 $codex-seecut，完成这次的口播精剪与证据配画。"
